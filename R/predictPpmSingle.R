@@ -32,8 +32,8 @@
 #' @export
 #' @method predict ppmSingle
 
-predict.ppmSingle <- function(object = best,
-                              newdata = r,
+predict.ppmSingle <- function(object = NULL,
+                              newdata = NULL,
                               se = TRUE,
                               level = 0.95,
                               crs = NULL){
