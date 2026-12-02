@@ -4,7 +4,7 @@
 \alias{predict.ppmSingle}
 \title{Generate predictions from ppmSingle object}
 \usage{
-\method{predict}{ppmSingle}(object = best, newdata = r, se = TRUE, level = 0.95, crs = NULL)
+\method{predict}{ppmSingle}(object = NULL, newdata = NULL, se = TRUE, level = 0.95, crs = NULL)
 }
 \arguments{
 \item{object}{A model object of class ppmSingle}
